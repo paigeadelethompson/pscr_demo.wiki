@@ -1,5 +1,5 @@
 ##### Notice: Wiki was automatic generated from project sources as project API documentation. Do not edit manually!API Index
-=========* [ComposerAutoloaderInit9cdb7942356fa26e13c0fe5e3b136720](ComposerAutoloaderInit9cdb7942356fa26e13c0fe5e3b136720)
+=====* [ComposerAutoloaderInit9cdb7942356fa26e13c0fe5e3b136720](ComposerAutoloaderInit9cdb7942356fa26e13c0fe5e3b136720)
 * Composer
     * Composer\Autoload
         * [ComposerStaticInit9cdb7942356fa26e13c0fe5e3b136720](Composer-Autoload-ComposerStaticInit9cdb7942356fa26e13c0fe5e3b136720)
