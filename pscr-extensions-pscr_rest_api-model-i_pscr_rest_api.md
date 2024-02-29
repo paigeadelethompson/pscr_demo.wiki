@@ -4,7 +4,7 @@
 \* Namespace:\_rest_api \* This is an **interface**Methods ——-
  handle_requestmixed pscr\_rest_api\_pscr_rest_api::handle_request()
 
-- Visibility: **public**  get_resultmixed
+-  **public**  get_resultmixed
   pscr\_rest_api\_pscr_rest_api::get_result()
 
-- Visibility: **public**
+-  **public**

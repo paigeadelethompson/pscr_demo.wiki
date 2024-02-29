@@ -5,69 +5,69 @@ Namespace:\_contentParent
 class:[pscr\_content\_tag](pscr-extensions-pscr_content-model-html_tag)Properties
 ———-  child_tagspublic child_tags
 
-- Visibility: **public**  propertiespublic properties
+-  **public**  propertiespublic properties
 
-- Visibility: **public**  innerTextpublic innerText
+-  **public**  innerTextpublic innerText
 
-- Visibility: **public**  close_tagprotected mixed close_tag
+-  **public**  close_tagprotected mixed close_tag
 
-- ## Visibility: **protected**Methods
+- ##  **protected**Methods
 
    rowsmixed pscr\_content::rows(mixed rows)
 
-- Visibility: **public** # Arguments\*rows **mixed**  colsmixed
+-  **public** # Arguments\*rows **mixed**  colsmixed
   pscr\_content::cols(mixed cols)
 
-- Visibility: **public** # Arguments\*cols **mixed**
+-  **public** # Arguments\*cols **mixed**
    get_close_tag_typemixed pscr\_content\_tag::get_close_tag_type()
 
-- Visibility: **public**\* This method is defined
-  by[pscr\_content\_tag](pscr-extensions-pscr_content-model-html_tag)
+-  **public**\* This method is defined
+  by [pscr\_content\_tag](pscr-extensions-pscr_content-model-html_tag)
    \_\_setmixed pscr\_content\_tag::\_\_set(name, value)
 
-- Visibility: **public**\* This method is defined
-  by[pscr\_content\_tag](pscr-extensions-pscr_content-model-html_tag) #
+-  **public**\* This method is defined
+  by [pscr\_content\_tag](pscr-extensions-pscr_content-model-html_tag) #
   Arguments*name **mixed***value **mixed**  \_\_getmixed
   pscr\_content\_tag::\_\_get(name)
 
-- Visibility: **public**\* This method is defined
-  by[pscr\_content\_tag](pscr-extensions-pscr_content-model-html_tag) #
+-  **public**\* This method is defined
+  by [pscr\_content\_tag](pscr-extensions-pscr_content-model-html_tag) #
   Arguments\*name **mixed**  \_\_callmixed
   pscr\_content\_tag::\_\_call(name, arguments)
 
-- Visibility: **public**\* This method is defined
-  by[pscr\_content\_tag](pscr-extensions-pscr_content-model-html_tag) #
+-  **public**\* This method is defined
+  by [pscr\_content\_tag](pscr-extensions-pscr_content-model-html_tag) #
   Arguments*name **mixed***arguments **mixed**  \_\_constructmixed
   pscr\_content\_tag::\_\_construct(null arguments)html_tag constructor.
 
-- Visibility: **public**\* This method is defined
-  by[pscr\_content\_tag](pscr-extensions-pscr_content-model-html_tag) #
+-  **public**\* This method is defined
+  by [pscr\_content\_tag](pscr-extensions-pscr_content-model-html_tag) #
   Arguments\*arguments **null**  classmixed
   pscr\_content\_tag::class(mixed class)
 
-- Visibility: **public**\* This method is defined
-  by[pscr\_content\_tag](pscr-extensions-pscr_content-model-html_tag) #
+-  **public**\* This method is defined
+  by [pscr\_content\_tag](pscr-extensions-pscr_content-model-html_tag) #
   Arguments\*class **mixed**  namemixed
   pscr\_content\_tag::name(mixed name)
 
-- Visibility: **public**\* This method is defined
-  by[pscr\_content\_tag](pscr-extensions-pscr_content-model-html_tag) #
+-  **public**\* This method is defined
+  by [pscr\_content\_tag](pscr-extensions-pscr_content-model-html_tag) #
   Arguments\*name **mixed**  idmixed pscr\_content\_tag::id(mixed id)
 
-- Visibility: **public**\* This method is defined
-  by[pscr\_content\_tag](pscr-extensions-pscr_content-model-html_tag) #
+-  **public**\* This method is defined
+  by [pscr\_content\_tag](pscr-extensions-pscr_content-model-html_tag) #
   Arguments\*id **mixed**  inner_textmixed
   pscr\_content\_tag::inner_text(mixed value)
 
-- Visibility: **public**\* This method is defined
-  by[pscr\_content\_tag](pscr-extensions-pscr_content-model-html_tag) #
+-  **public**\* This method is defined
+  by [pscr\_content\_tag](pscr-extensions-pscr_content-model-html_tag) #
   Arguments\*value **mixed**  valuemixed
   pscr\_content\_tag::value(mixed value)
 
-- Visibility: **public**\* This method is defined
-  by[pscr\_content\_tag](pscr-extensions-pscr_content-model-html_tag) #
+-  **public**\* This method is defined
+  by [pscr\_content\_tag](pscr-extensions-pscr_content-model-html_tag) #
   Arguments\*value **mixed**  \_\_toStringstring
   pscr\_content\_tag::\_\_toString()
 
-- Visibility: **public**\* This method is defined
-  by[pscr\_content\_tag](pscr-extensions-pscr_content-model-html_tag)
+-  **public**\* This method is defined
+  by [pscr\_content\_tag](pscr-extensions-pscr_content-model-html_tag)

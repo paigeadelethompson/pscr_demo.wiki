@@ -5,5 +5,5 @@ Namespace:Parent class:ExceptionMethods ——-  \_\_constructmixed
 pscr\_exception::\_\_construct(string message, int code, \|null
 previous)pscr_exception constructor.
 
-- Visibility: **public** # Arguments*message **string***code
+-  **public** # Arguments*message **string***code
   **int**\*previous **pscr\|null**

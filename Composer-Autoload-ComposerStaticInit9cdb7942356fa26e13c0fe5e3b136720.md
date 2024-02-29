@@ -9,7 +9,7 @@
   ‘pscr\extensions\pscr_rest_api\\’ =\> 30,
   ‘pscr\extensions\pscr_content\\’ =\> 29, ‘pscr\apps\home\\’ =\> 15))
 
-- Visibility: **public**  prefixDirsPsr4public mixed prefixDirsPsr4 =
+-  **public**  prefixDirsPsr4public mixed prefixDirsPsr4 =
   array(‘pscr\lib\\’ =\> array(0 =\> **DIR** . ‘/..’ .
   ‘/paigeadelethompson/pscr_core/lib’),
   ‘pscr\extensions\static_loader\\’ =\> array(0 =\> **DIR** . ‘/..’ .
@@ -21,10 +21,10 @@
   ‘pscr\apps\home\\’ =\> array(0 =\> **DIR** . ‘/..’ .
   ‘/paigeadelethompson/pscr_home/apps/home’))
 
-- Visibility: **public**  fallbackDirsPsr4public mixed
+-  **public**  fallbackDirsPsr4public mixed
   fallbackDirsPsr4 = array(0 =\> **DIR** . ‘/../..’ . ‘/apps’)
 
-- Visibility: **public**  classMappublic mixed classMap =
+-  **public**  classMappublic mixed classMap =
   array(‘Composer\InstalledVersions’ =\> **DIR** . ‘/..’ .
   ‘/composer/InstalledVersions.php’, ‘pscr\apps\home\about’ =\> **DIR**
   . ‘/..’ . ‘/paigeadelethompson/pscr_home/apps/home/about.php’,
@@ -366,10 +366,10 @@
   ‘pscr\lib\session\session’ =\> **DIR** . ‘/..’ .
   ‘/paigeadelethompson/pscr_core/lib/session/session.php’)
 
-- ## Visibility: **public**Methods
+- ##  **public**Methods
 
    getInitializermixed
   Composer9cdb7942356fa26e13c0fe5e3b136720::getInitializer(loader)
 
-- Visibility: **public**\* This method is **static**.####
+-  **public**\* This method is **static**.####
   Arguments\*loader **[Composer](Composer-Autoload-ClassLoader)**

@@ -3,33 +3,33 @@
 ===============Class logger \* Class name:logger \* Namespace: ———-
  instanceprivate instance
 
-- Visibility: **private**  settingsprivate settings
+-  **private**  settingsprivate settings
 
-- Visibility: **private**  dataprivate data
+-  **private**  dataprivate data
 
-- ## Visibility: **private**Methods
+- ##  **private**Methods
 
    \_\_setmixed pscr::\_\_set(name, value)
 
-- Visibility: **public** # Arguments*name **mixed***value **mixed**
+-  **public** # Arguments*name **mixed***value **mixed**
    \_\_getmixed\|null pscr::\_\_get(name)
 
-- Visibility: **public** # Arguments\*name **mixed**  *pscr::*()
+-  **public** # Arguments\*name **mixed**  *pscr::*()
 
-- Visibility: **public**\* This method is **static**.
+-  **public**\* This method is **static**.
    \_\_constructmixed pscr::\_\_construct()logger constructor.
 
-- Visibility: **private**  get_log_stringstring
+-  **private**  get_log_stringstring
   pscr::get_log_string(array)
 
-- Visibility: **public** # Arguments\*array **mixed**  infomixed
+-  **public** # Arguments\*array **mixed**  infomixed
   pscr::info(sender, mixed params)
 
-- Visibility: **public** # Arguments*sender **mixed***params
+-  **public** # Arguments*sender **mixed***params
   **mixed**  warnmixed pscr::warn(sender, mixed params)
 
-- Visibility: **public** # Arguments*sender **mixed***params
+-  **public** # Arguments*sender **mixed***params
   **mixed**  errormixed pscr::error(sender, mixed params)
 
-- Visibility: **public** # Arguments*sender **mixed***params
+-  **public** # Arguments*sender **mixed***params
   **mixed**

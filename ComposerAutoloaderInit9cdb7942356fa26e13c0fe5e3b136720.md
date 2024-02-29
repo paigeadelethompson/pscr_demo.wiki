@@ -6,14 +6,14 @@
 
    loaderprivate mixed loader
 
-- ## Visibility: **private**Methods
+- ##  **private**Methods
 
    loadClassLoadermixed
   ComposerAutoloaderInit9cdb7942356fa26e13c0fe5e3b136720::loadClassLoader(mixed
   class)
 
-- Visibility: **public**\* This method is **static**.####
+-  **public**\* This method is **static**.####
   Arguments\*class **mixed**
    getLoaderComposerAutoloaderInit9cdb7942356fa26e13c0fe5e3b136720::getLoader()
 
-- Visibility: **public**\* This method is **static**.
+-  **public**\* This method is **static**.

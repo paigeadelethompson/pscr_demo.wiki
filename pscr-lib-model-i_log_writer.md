@@ -4,5 +4,5 @@
 Namespace: \* This is an **interface**Methods ——-  logmixed
 pscr\_log_writer::log(message, level)
 
-- Visibility: **public** # Arguments*message **mixed***level
+-  **public** # Arguments*message **mixed***level
   **mixed**

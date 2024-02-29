@@ -4,9 +4,9 @@
 name:i_argument_parser \* Namespace: \* This is an **interface**Methods
 ——-  usagemixed pscr\_argument_parser::usage(caller, arguments)
 
-- Visibility: **public** # Arguments*caller **mixed***arguments
+-  **public** # Arguments*caller **mixed***arguments
   **mixed**  executemixed pscr\_argument_parser::execute(caller,
   arguments)
 
-- Visibility: **public** # Arguments*caller **mixed***arguments
+-  **public** # Arguments*caller **mixed***arguments
   **mixed**
