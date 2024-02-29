@@ -1,15 +1,15 @@
-# \##### Notice: Wiki was automatic generated from project sources as project API documentation. Do not edit manually!Composer9cdb7942356fa26e13c0fe5e3b136720
+#  ## Notice: Wiki was automatic generated from project sources as project API documentation. Do not edit manually!Composer9cdb7942356fa26e13c0fe5e3b136720
 
 - Class name:ComposerStaticInit9cdb7942356fa26e13c0fe5e3b136720
 
 - ## Namespace:
 
-  \###prefixLengthsPsr4public mixed prefixLengthsPsr4 = array(‘p’ =\>
+   prefixLengthsPsr4public mixed prefixLengthsPsr4 = array(‘p’ =\>
   array(‘pscr\lib\\’ =\> 9, ‘pscr\extensions\static_loader\\’ =\> 30,
   ‘pscr\extensions\pscr_rest_api\\’ =\> 30,
   ‘pscr\extensions\pscr_content\\’ =\> 29, ‘pscr\apps\home\\’ =\> 15))
 
-- Visibility: **public** \###prefixDirsPsr4public mixed prefixDirsPsr4 =
+- Visibility: **public**  prefixDirsPsr4public mixed prefixDirsPsr4 =
   array(‘pscr\lib\\’ =\> array(0 =\> **DIR** . ‘/..’ .
   ‘/paigeadelethompson/pscr_core/lib’),
   ‘pscr\extensions\static_loader\\’ =\> array(0 =\> **DIR** . ‘/..’ .
@@ -21,10 +21,10 @@
   ‘pscr\apps\home\\’ =\> array(0 =\> **DIR** . ‘/..’ .
   ‘/paigeadelethompson/pscr_home/apps/home’))
 
-- Visibility: **public** \###fallbackDirsPsr4public mixed
+- Visibility: **public**  fallbackDirsPsr4public mixed
   fallbackDirsPsr4 = array(0 =\> **DIR** . ‘/../..’ . ‘/apps’)
 
-- Visibility: **public** \###classMappublic mixed classMap =
+- Visibility: **public**  classMappublic mixed classMap =
   array(‘Composer\InstalledVersions’ =\> **DIR** . ‘/..’ .
   ‘/composer/InstalledVersions.php’, ‘pscr\apps\home\about’ =\> **DIR**
   . ‘/..’ . ‘/paigeadelethompson/pscr_home/apps/home/about.php’,
@@ -368,7 +368,7 @@
 
 - ## Visibility: **public**Methods
 
-  \###getInitializermixed
+   getInitializermixed
   Composer9cdb7942356fa26e13c0fe5e3b136720::getInitializer(loader)
 
 - Visibility: **public**\* This method is **static**.####

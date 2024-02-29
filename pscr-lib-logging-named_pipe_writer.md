@@ -3,18 +3,18 @@
 ===============Class php_default_logging \* Class name:named_pipe_writer
 \* Namespace:This class
 implements:[pscr\_log_writer](pscr-lib-model-i_log_writer)Properties
-———- \###out_bufprivate mixed out_buf
+———-  out_bufprivate mixed out_buf
 
 - ## Visibility: **private**Methods
 
-  \###\_\_constructmixed pscr\_pipe_writer::\_\_construct()
+   \_\_constructmixed pscr\_pipe_writer::\_\_construct()
 
-- Visibility: **public** \###logmixed pscr\_log_writer::log(message,
+- Visibility: **public**  logmixed pscr\_log_writer::log(message,
   level)
 
 - Visibility: **public**\* This method is defined
-  by[pscr\_log_writer](pscr-lib-model-i_log_writer)\####
-  Arguments*message **mixed***level **mixed** \###\_\_destructmixed
+  by[pscr\_log_writer](pscr-lib-model-i_log_writer) #
+  Arguments*message **mixed***level **mixed**  \_\_destructmixed
   pscr\_pipe_writer::\_\_destruct()
 
 - Visibility: **public**

@@ -2,16 +2,16 @@
 
 ===============Class syncdb \* Class name:apps \* Namespace:This class
 implements:[pscr\_argument_parser](pscr-lib-model-i_argument_parser)Methods
-——- \###\_\_constructmixed pscr::\_\_construct()
+——-  \_\_constructmixed pscr::\_\_construct()
 
-- Visibility: **public** \###usagemixed
+- Visibility: **public**  usagemixed
   pscr\_argument_parser::usage(caller, arguments)
 
 - Visibility: **public**\* This method is defined
-  by[pscr\_argument_parser](pscr-lib-model-i_argument_parser)\####
-  Arguments*caller **mixed***arguments **mixed** \###executemixed
+  by[pscr\_argument_parser](pscr-lib-model-i_argument_parser) #
+  Arguments*caller **mixed***arguments **mixed**  executemixed
   pscr\_argument_parser::execute(caller, arguments)
 
 - Visibility: **public**\* This method is defined
-  by[pscr\_argument_parser](pscr-lib-model-i_argument_parser)\####
+  by[pscr\_argument_parser](pscr-lib-model-i_argument_parser) #
   Arguments*caller **mixed***arguments **mixed**
