@@ -1,26 +1,18 @@
-##### Notice: Wiki was automatic generated from project sources as project API documentation. Do not edit manually!pscr\lib\model\pscr_settings
-===============Class pscr_settings
-* Class name:pscr_settings
-* Namespace:\pscr\lib\model* This is an **abstract** classProperties
-----------
-###dataprotected  data
+##### Notice: Wiki was automatic generated from project sources as project API documentation. Do not edit manually!pscr\_settings
 
+===============Class pscr_settings \* Class name:pscr_settings \*
+Namespace:This is an **abstract** classProperties ———- \###dataprotected
+data
 
+- ## Visibility: **protected**Methods
 
-* Visibility: **protected**Methods
--------
-###__constructmixed pscr\lib\model\pscr_settings::__construct()pscr_settings constructor.
+  \###\_\_constructmixed pscr\_settings::\_\_construct()pscr_settings
+  constructor.
 
+- Visibility: **public** \###\_\_setmixed pscr\_settings::\_\_set(name,
+  value)
 
+- Visibility: **public**\#### Arguments*name **mixed***value **mixed**
+  \###\_\_getmixed pscr\_settings::\_\_get(name)
 
-* Visibility: **public**
-###__setmixed pscr\lib\model\pscr_settings::__set(name, value)
-
-
-
-* Visibility: **public**#### Arguments*name **mixed***value **mixed**
-###__getmixed pscr\lib\model\pscr_settings::__get(name)
-
-
-
-* Visibility: **public**#### Arguments*name **mixed**
+- Visibility: **public**\#### Arguments\*name **mixed**
